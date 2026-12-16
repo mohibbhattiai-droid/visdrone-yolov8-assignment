@@ -3,10 +3,6 @@ AI 375 Computer Vision - Assignment 2
 Live small-object detection with the fine-tuned YOLOv8 model
 Muhammad Mohib Bhatti
 
-Put this file, best.pt and (optionally) a drone/traffic video in one folder, then:
-
-    python live_demo.py drone.mp4     a video file, played like a live stream
-    python live_demo.py 0             your webcam
 
 Keys:  R = record 18 seconds to demo_video.mp4      Q = quit
 """
