@@ -1,0 +1,329 @@
+{
+  "student": "Muhammad Mohib Bhatti",
+  "environment": {
+    "GPU": "Tesla T4",
+    "CUDA": "13.0",
+    "Python": "3.13.18",
+    "OS": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "ultralytics": "8.4.242",
+    "opencv-python": "4.14.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0"
+  },
+  "seed": 42,
+  "model": "yolov8n.pt",
+  "imgsz": 640,
+  "epochs": 20,
+  "batch": 16,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "train_minutes": 28.381500000000003,
+  "best_epoch": 20,
+  "splits": {
+    "train": {
+      "images": 6471,
+      "objects": 343204
+    },
+    "val": {
+      "images": 548,
+      "objects": 38759
+    },
+    "test": {
+      "images": 1610,
+      "objects": 75102
+    }
+  },
+  "baseline": {
+    "Precision": 0.22662491938094143,
+    "Recall": 0.07329840292279262,
+    "mAP@0.5": 0.058503026958685776,
+    "mAP@0.5:0.95": 0.03134782346664334,
+    "Inference time (ms)": 7.036828400005106,
+    "Total time per image (ms)": 9.75663183000961,
+    "FPS": 102.49438714333603
+  },
+  "finetuned": {
+    "Precision": 0.4963139448056446,
+    "Recall": 0.31267483372763344,
+    "mAP@0.5": 0.30443896969679596,
+    "mAP@0.5:0.95": 0.17191354634850756,
+    "Inference time (ms)": 6.255151569991995,
+    "Total time per image (ms)": 9.005472129970258,
+    "FPS": 111.04359500175397
+  },
+  "finetuned_10_classes": {
+    "pedestrian": {
+      "Precision": 0.3572888280225787,
+      "Recall": 0.2205560316100162,
+      "AP@0.5": 0.18843346212023582,
+      "AP@0.5:0.95": 0.07209043032067629
+    },
+    "people": {
+      "Precision": 0.4040674929511972,
+      "Recall": 0.09127979924717691,
+      "AP@0.5": 0.09605134617322339,
+      "AP@0.5:0.95": 0.031567141002625664
+    },
+    "bicycle": {
+      "Precision": 0.22772593430237498,
+      "Recall": 0.04685099846390169,
+      "AP@0.5": 0.05252911996393073,
+      "AP@0.5:0.95": 0.02173559164728839
+    },
+    "car": {
+      "Precision": 0.531967672903215,
+      "Recall": 0.6840492982831089,
+      "AP@0.5": 0.6369862172740559,
+      "AP@0.5:0.95": 0.37868318299494363
+    },
+    "van": {
+      "Precision": 0.3043339044305666,
+      "Recall": 0.3499163482104251,
+      "AP@0.5": 0.26844442701406973,
+      "AP@0.5:0.95": 0.1671415023065051
+    },
+    "truck": {
+      "Precision": 0.3962192631795915,
+      "Recall": 0.34185784129371943,
+      "AP@0.5": 0.3050634107359271,
+      "AP@0.5:0.95": 0.1854595423991717
+    },
+    "tricycle": {
+      "Precision": 0.21977319979281884,
+      "Recall": 0.15283018867924528,
+      "AP@0.5": 0.10853928583497412,
+      "AP@0.5:0.95": 0.05372926724015188
+    },
+    "awning-tricycle": {
+      "Precision": 0.31510228305290594,
+      "Recall": 0.1428619337641212,
+      "AP@0.5": 0.12083953091740271,
+      "AP@0.5:0.95": 0.06177841535992777
+    },
+    "bus": {
+      "Precision": 0.5878986342359661,
+      "Recall": 0.49348281823597384,
+      "AP@0.5": 0.4937756118932262,
+      "AP@0.5:0.95": 0.3243236550612935
+    },
+    "motor": {
+      "Precision": 0.3296242727663075,
+      "Recall": 0.24756201881950385,
+      "AP@0.5": 0.19243384084043366,
+      "AP@0.5:0.95": 0.06951537433549407
+    },
+    "ALL": {
+      "Precision": 0.36740014856375225,
+      "Recall": 0.27712472766071927,
+      "AP@0.5": 0.2463096252767479,
+      "AP@0.5:0.95": 0.1366024102668078
+    }
+  },
+  "per_class": {
+    "person": {
+      "Baseline Precision": 0.3970993278941537,
+      "Baseline Recall": 0.08355854210795413,
+      "Baseline AP@0.5": 0.07871646106690904,
+      "Baseline AP@0.5:0.95": 0.0344932905669552,
+      "Fine-tuned Precision": 0.4727854879378232,
+      "Fine-tuned Recall": 0.1804470089840041,
+      "Fine-tuned AP@0.5": 0.18219091571465182,
+      "Fine-tuned AP@0.5:0.95": 0.06758693812777704
+    },
+    "bicycle": {
+      "Baseline Precision": 0.050173759776875444,
+      "Baseline Recall": 0.0015360983102918587,
+      "Baseline AP@0.5": 0.0011001100110011,
+      "Baseline AP@0.5:0.95": 0.00039278032805783146,
+      "Fine-tuned Precision": 0.3326634925911423,
+      "Fine-tuned Recall": 0.029953917050691243,
+      "Fine-tuned AP@0.5": 0.029802944611141052,
+      "Fine-tuned AP@0.5:0.95": 0.01469729724084717
+    },
+    "car": {
+      "Baseline Precision": 0.4103414896344195,
+      "Baseline Recall": 0.20983897178312896,
+      "Baseline AP@0.5": 0.19915246158863767,
+      "Baseline AP@0.5:0.95": 0.10825883549355379,
+      "Fine-tuned Precision": 0.6768149702284535,
+      "Fine-tuned Recall": 0.6722239154503892,
+      "Fine-tuned AP@0.5": 0.6852977701507494,
+      "Fine-tuned AP@0.5:0.95": 0.4022327668588992
+    },
+    "motorcycle": {
+      "Baseline Precision": 0.2254782226203992,
+      "Baseline Recall": 0.009751924721984603,
+      "Baseline AP@0.5": 0.00888252887788779,
+      "Baseline AP@0.5:0.95": 0.004101178774724262,
+      "Fine-tuned Precision": 0.3909389209919557,
+      "Fine-tuned Recall": 0.21916167664670658,
+      "Fine-tuned AP@0.5": 0.1872657013865983,
+      "Fine-tuned AP@0.5:0.95": 0.06805845429387428
+    },
+    "bus": {
+      "Baseline Precision": 0.12074761811953887,
+      "Baseline Recall": 0.04183673469387755,
+      "Baseline AP@0.5": 0.018232425833805348,
+      "Baseline AP@0.5:0.95": 0.013976391108380736,
+      "Fine-tuned Precision": 0.6292712595646103,
+      "Fine-tuned Recall": 0.4741496598639456,
+      "Fine-tuned AP@0.5": 0.4629051075725094,
+      "Fine-tuned AP@0.5:0.95": 0.30901562382564124
+    },
+    "truck": {
+      "Baseline Precision": 0.1559090982402617,
+      "Baseline Recall": 0.09326814591951861,
+      "Baseline AP@0.5": 0.04493417437387373,
+      "Baseline AP@0.5:0.95": 0.02686446452818817,
+      "Fine-tuned Precision": 0.47540953751988246,
+      "Fine-tuned Recall": 0.3001128243700639,
+      "Fine-tuned AP@0.5": 0.27917137874512554,
+      "Fine-tuned AP@0.5:0.95": 0.1698901977440062
+    }
+  },
+  "tp_fp_fn": {
+    "Baseline": {
+      "True positives": 5232.0,
+      "False positives": 1945.0,
+      "Missed objects": 68741.0,
+      "Precision": 0.7289954019785425,
+      "Recall": 0.07072850905059955
+    },
+    "Fine-tuned": {
+      "True positives": 29288.0,
+      "False positives": 13047.0,
+      "Missed objects": 44685.0,
+      "Precision": 0.6918152828628794,
+      "Recall": 0.3959282440890595
+    }
+  },
+  "recall_by_size": {
+    "small (<32\u00b2 px)": {
+      "Objects": 50300,
+      "Baseline recall": 0.01389662027833002,
+      "Fine-tuned recall": 0.24087475149105367
+    },
+    "medium (32\u00b2\u201396\u00b2 px)": {
+      "Objects": 21307,
+      "Baseline recall": 0.1748721077580138,
+      "Fine-tuned recall": 0.7153517623316281
+    },
+    "large (\u226596\u00b2 px)": {
+      "Objects": 2366,
+      "Baseline recall": 0.3410819949281488,
+      "Fine-tuned recall": 0.8157227387996618
+    }
+  },
+  "crowded": {
+    "Crowded (\u226556 objects) | Baseline": {
+      "Images": 406,
+      "Precision": 0.22120592697063687,
+      "Recall": 0.06793397600287282,
+      "mAP@0.5": 0.05644656199990115,
+      "mAP@0.5:0.95": 0.028602164985946584,
+      "Precision@0.25": 0.7532276995305164,
+      "Recall@0.25": 0.06414292853573213
+    },
+    "Crowded (\u226556 objects) | Fine-tuned": {
+      "Images": 406,
+      "Precision": 0.4663136463988504,
+      "Recall": 0.28868521827127785,
+      "mAP@0.5": 0.2737250100960174,
+      "mAP@0.5:0.95": 0.15045020479081084,
+      "Precision@0.25": 0.6656310884102996,
+      "Recall@0.25": 0.3158670664667666
+    },
+    "Less crowded (<56 objects) | Baseline": {
+      "Images": 1204,
+      "Precision": 0.2138178507383085,
+      "Recall": 0.07489017613346759,
+      "mAP@0.5": 0.06007045285161076,
+      "mAP@0.5:0.95": 0.03379862899428305,
+      "Precision@0.25": 0.7070841071902362,
+      "Recall@0.25": 0.07849085500544871
+    },
+    "Less crowded (<56 objects) | Fine-tuned": {
+      "Images": 1204,
+      "Precision": 0.5254733973388275,
+      "Recall": 0.32925538881240396,
+      "mAP@0.5": 0.3264677580359076,
+      "mAP@0.5:0.95": 0.18688349932021958,
+      "Precision@0.25": 0.7131168608636053,
+      "Recall@0.25": 0.4902954083586134
+    }
+  },
+  "confidence": {
+    "Baseline": {
+      "Detections": 7177.0,
+      "Mean confidence": 0.4543817639350891,
+      "Mean confidence (correct)": 0.48853588104248047,
+      "Mean confidence (false positive)": 0.36250796914100647
+    },
+    "Fine-tuned": {
+      "Detections": 42335.0,
+      "Mean confidence": 0.5131295919418335,
+      "Mean confidence (correct)": 0.5805464386940002,
+      "Mean confidence (false positive)": 0.361791729927063
+    }
+  },
+  "samples": [
+    {
+      "sample": 1,
+      "image": "9999938_00000_d_0000048",
+      "GT objects (shared)": 18,
+      "Baseline detections": 1,
+      "Baseline mean conf": 0.5764402151107788,
+      "Baseline correct": 0,
+      "Fine-tuned detections": 13,
+      "Fine-tuned mean conf": 0.5675283074378967,
+      "Fine-tuned correct": 8
+    },
+    {
+      "sample": 2,
+      "image": "9999952_00000_d_0000098",
+      "GT objects (shared)": 29,
+      "Baseline detections": 1,
+      "Baseline mean conf": 0.3746747374534607,
+      "Baseline correct": 0,
+      "Fine-tuned detections": 14,
+      "Fine-tuned mean conf": 0.5439915060997009,
+      "Fine-tuned correct": 8
+    },
+    {
+      "sample": 3,
+      "image": "9999952_00000_d_0000295",
+      "GT objects (shared)": 42,
+      "Baseline detections": 1,
+      "Baseline mean conf": 0.3317909240722656,
+      "Baseline correct": 0,
+      "Fine-tuned detections": 28,
+      "Fine-tuned mean conf": 0.4968169033527374,
+      "Fine-tuned correct": 18
+    },
+    {
+      "sample": 4,
+      "image": "0000074_15298_d_0000030",
+      "GT objects (shared)": 62,
+      "Baseline detections": 15,
+      "Baseline mean conf": 0.4740177094936371,
+      "Baseline correct": 12,
+      "Fine-tuned detections": 36,
+      "Fine-tuned mean conf": 0.4985429346561432,
+      "Fine-tuned correct": 26
+    },
+    {
+      "sample": 5,
+      "image": "9999993_00000_d_0000024",
+      "GT objects (shared)": 120,
+      "Baseline detections": 13,
+      "Baseline mean conf": 0.4448562264442444,
+      "Baseline correct": 8,
+      "Fine-tuned detections": 75,
+      "Fine-tuned mean conf": 0.5105424523353577,
+      "Fine-tuned correct": 39
+    }
+  ]
+}
