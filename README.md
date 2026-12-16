@@ -23,6 +23,7 @@ YOLOv8n pretrained on COCO (the baseline) is compared with the same model fine-t
 
 | Path | Content |
 | --- | --- |
+| `AI375_A2_YOLOv8_VisDrone.ipynb` | Complete code with all outputs, run on Google Colab |
 | `weights/best.pt` | Fine-tuned model (10 VisDrone classes) |
 | `training/` | Training settings, log of every epoch, dataset file |
 | `results/` | Tables, graphs and sample detections |
